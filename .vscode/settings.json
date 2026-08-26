@@ -1,0 +1,4 @@
+{
+    "ruff.format.preview": false,
+    "ruff.lint.preview": false
+}
